@@ -1,4 +1,4 @@
-## **HUOM** Railsin versio 5.0 on jo ilmestynyt, emme kuitenkaan käytä kurssilla sitä. Voit omalla vastuulla käyttää myös versiota 5.0, mutta siinä tapauksessa joudut itse selvittämään versioiden välillä tapahtuneet muutokset.
+### **HUOM** Railsin versio 5.0 on jo ilmestynyt, emme kuitenkaan käytä kurssilla sitä. Voit omalla vastuulla käyttää myös versiota 5.0, mutta siinä tapauksessa joudut itse selvittämään versioiden välillä tapahtuneet muutokset.
 
 **:exclamation: Asennuksessa kestää erityisesti laitoksen koneilla pitkään :exclamation:**
 
