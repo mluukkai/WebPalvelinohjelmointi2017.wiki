@@ -8,7 +8,9 @@ Varaa asennukseen kunnolla aikaa ja tee se mieluusti joskus kun levypalvelinten 
  
 --
 
-Asennamme tässä Rubyn version 2.3.0 ja Railsin version 4.2.4 viimeaikoina suosioon nousseella [rbenv-versiomanagerilla] (https://github.com/sstephenson/rbenv)
+Asennamme tässä Rubyn version 2.4.0 ja Railsin version 4.2.7 viimeaikoina suosioon nousseella [rbenv-versiomanagerilla] (https://github.com/sstephenson/rbenv)
+
+**HUOM** Railsin versio 5.0 on jo ilmestynyt, emme kuitenkaan käytä kurssilla sitä. Voit omalla vastuulla käyttää myös versiota 5.0, mutta siinä tapauksessa joudut itse selvittämään versioiden välillä tapahtuneet muutokset.
 
 Voit halutessasi käyttää myös [RVM:ää](https://rvm.io/rvm/install)  eli rbenvin hieman vanhempaa lähisukulaista.
 
@@ -20,7 +22,7 @@ Voit halutessasi käyttää myös [RVM:ää](https://rvm.io/rvm/install)  eli rb
 
 Ruby on Railsin asentaminen Windowsiin onnistuu (ehkä) sivun [http://railsinstaller.org/en](http://railsinstaller.org/en) ohjeilla (valitse versio 2.1), saatat tosin joutua tekemään sivulla [https://gist.github.com/luislavena/f064211759ee0f806c88](https://gist.github.com/luislavena/f064211759ee0f806c88) kerrotut toimenpiteet (step1, ..., step4)
 
-Kurssilla ei tarjota mitään tukea tai apua Windows-asennuksen tekemiseen. Jos asennus em. ohjeilla ei onnistu, Windows-käyttäjille on tarjolla [Virtual Box -image](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/railsin-asennus#virtualbox), johon on esiasennettu Linux sekä Rails-kehitysympäristö. 
+Kurssilla ei tarjota mitään tukea tai apua Windows-asennuksen tekemiseen. Jos asennus em. ohjeilla ei onnistu, Windows-käyttäjille on tarjolla [Virtual Box -image](https://github.com/mluukkai/WebPalvelinohjelmointi2017/wiki/railsin-asennus#virtualbox), johon on esiasennettu Linux sekä Rails-kehitysympäristö. 
 
 Jos haluat välttämättä käyttää Windowsia ja et suostu virtuaaliympäristön käyttöön, tapahtuu kurssille osallistuminen omalla vastuulla.
 
@@ -40,7 +42,7 @@ Seuraa sivun [https://github.com/rbenv/rbenv#installation](https://github.com/rb
 * HUOM: kohdissa 2 ja 3 joudut (ainakin) laitoksen koneissa muuttamaan tiedostoa <code>.bashrc</code>
 * HUOM: muista asentaa myös ruby-build (yllä linkatun ohjeen 5. kohta eli https://github.com/rbenv/ruby-build#readme) ohjeen "Installing as an rbenv plugin" mukaan
 
-Siirry kohtaan [Rubyn ja railsin asennus](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/railsin-asennus#rubyn-ja-railsin-asennus)
+Siirry kohtaan [Rubyn ja railsin asennus](https://github.com/mluukkai/WebPalvelinohjelmointi2017/wiki/railsin-asennus#rubyn-ja-railsin-asennus)
 
 ## rbenv OSXlle
 
@@ -121,11 +123,11 @@ Hae koneellesi myös [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/d
 
 Varmista virtuaalikoneesi asetuksista (settings/network), että verkkoadapteri on tyyppiä  __bridged adapter__:
 
-![](https://raw.githubusercontent.com/mluukkai/WebPalvelinohjelmointi2016/master/images/kuva1.png)
+![](https://raw.githubusercontent.com/mluukkai/WebPalvelinohjelmointi2017/master/images/kuva1.png)
 
 Käynnistä virtuaalikone. Käyttäjätunnus on `wadror` ja salasana  `wadror`. Kirjauduttuasi selvitä koneen _ip-osoite_ komennolla <code>ifconfig</code>. Tulostus näyttää seuraavalta:
 
-![](https://raw.githubusercontent.com/mluukkai/WebPalvelinohjelmointi2016/master/images/kuva2a.png)
+![](https://raw.githubusercontent.com/mluukkai/WebPalvelinohjelmointi2017/master/images/kuva2a.png)
 
 Esimerkin tapauksessa ip-osoite on `192.168.10.112`
 
@@ -135,7 +137,7 @@ Virtuaalikoneeseen kannattaa ottaa yhteys PuTTY:llä. Eli avaa ohjela, ja laita 
 
 Virtuaalikoneella olevia tiedostoja on ehkä parasta editoida windowsista käsin. Se taas onnistuu liittämällä virtuaalikoneen kotihakemisto Windowsiin. Avaa file explorer, klikkaa oikeaa hiiren nappia _computer:in_ kohdalla ja valitse _map network drive_:
 
-![](https://raw.githubusercontent.com/mluukkai/WebPalvelinohjelmointi2016/master/images/kuva3.png)
+![](https://raw.githubusercontent.com/mluukkai/WebPalvelinohjelmointi2017/master/images/kuva3.png)
 
 Anna osoitteeksi `\\virtuaalikoneenip-osoite\wadror`. Käyttäjätunnuksen ja salasanan syöttämisen jälkeen virtuaalikoneen kotihakemisto näkyy windowsissa omana levynään. 
 
