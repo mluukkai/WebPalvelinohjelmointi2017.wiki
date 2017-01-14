@@ -1,3 +1,5 @@
+## **HUOM** Railsin versio 5.0 on jo ilmestynyt, emme kuitenkaan käytä kurssilla sitä. Voit omalla vastuulla käyttää myös versiota 5.0, mutta siinä tapauksessa joudut itse selvittämään versioiden välillä tapahtuneet muutokset.
+
 **:exclamation: Asennuksessa kestää erityisesti laitoksen koneilla pitkään :exclamation:**
 
 **:exclamation: HUOM sudoa ei tule käyttää rbenv:iä tai muita rubyn versiomanagereja käyttäessä (poislukien kirjastojen asentaminen):exclamation:** 
@@ -9,8 +11,6 @@ Varaa asennukseen kunnolla aikaa ja tee se mieluusti joskus kun levypalvelinten 
 --
 
 Asennamme tässä Rubyn version 2.4.0 ja Railsin version 4.2.7 viimeaikoina suosioon nousseella [rbenv-versiomanagerilla] (https://github.com/sstephenson/rbenv)
-
-**HUOM** Railsin versio 5.0 on jo ilmestynyt, emme kuitenkaan käytä kurssilla sitä. Voit omalla vastuulla käyttää myös versiota 5.0, mutta siinä tapauksessa joudut itse selvittämään versioiden välillä tapahtuneet muutokset.
 
 Voit halutessasi käyttää myös [RVM:ää](https://rvm.io/rvm/install)  eli rbenvin hieman vanhempaa lähisukulaista.
 
