@@ -9,7 +9,7 @@
  * perjantai 15-18 BK107
 * kurssin irc-kanava #wadror
   * **Huom**: kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
-* kurssilla on myös [telegram](https://telegram.org)-kanava <https://t.me/joinchat/AAAAAEDSU-21kZJCztUeBw>
+* kurssilla on myös [telegram](https://telegram.org)-kanava <https://t.me/rorwepa>
 * Rubyn harjoitteluun tarkoitetun materiaalin [ensimmäinen osa](https://github.com/HY-TKTL/ruby-materiaali/blob/master/Perusteet.md) ja [toinen osa](https://github.com/HY-TKTL/ruby-materiaali/blob/master/LuokkiaJaOlioita.md)
 
 ## Yleistä
