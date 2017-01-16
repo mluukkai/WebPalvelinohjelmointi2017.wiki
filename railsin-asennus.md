@@ -92,7 +92,6 @@ Varmista, että komennon <code>which ruby</code> tulos on suunnilleen seuraava:
 Asennetaan sitten Rails antamalla komentoriviltä seuraavat komennot (vastaa mahdollisiin __Overwrite the executable?__ -kyselyihin Y):
 
     echo 'gem: --no-ri --no-rdoc' >> ~/.gemrc
-    gem install rdoc
     gem install bundler
     gem install rspec
     gem install rake 
