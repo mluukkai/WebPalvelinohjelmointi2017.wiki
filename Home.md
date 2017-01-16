@@ -42,7 +42,11 @@ Luento maanantaisin klo 16-18 salissa CK112.
 
 ### Paja
 
-Pajaa 6-8 tuntia viikossa. Ajat päätetään 16.1. luennolla
+tiistai 10-12
+torstai 12-14
+perjantai 15-18
+
+Sali on todennäköisesti B221, tarkasta ovelta.
 
 ## Materiaali ja laskarit
 
