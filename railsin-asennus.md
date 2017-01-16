@@ -97,7 +97,7 @@ Asennetaan sitten Rails antamalla komentoriviltä seuraavat komennot (vastaa mah
     gem install rspec
     gem install rake 
     rbenv rehash
-    gem install rails
+    gem install rails -v 4.2.7
     rbenv rehash
 
 **Huom:** Jos saat seuraavan virheen käynnistäessäsi palvelinta: 
