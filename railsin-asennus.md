@@ -10,7 +10,7 @@ Varaa asennukseen kunnolla aikaa ja tee se mieluusti joskus kun levypalvelinten 
  
 --
 
-Asennamme tässä Rubyn version 2.4.0 ja Railsin version 4.2.7 viimeaikoina suosioon nousseella [rbenv-versiomanagerilla] (https://github.com/sstephenson/rbenv)
+Asennamme tässä Rubyn version 2.3.1 ja Railsin version 4.2.7 viimeaikoina suosioon nousseella [rbenv-versiomanagerilla] (https://github.com/sstephenson/rbenv)
 
 Voit halutessasi käyttää myös [RVM:ää](https://rvm.io/rvm/install)  eli rbenvin hieman vanhempaa lähisukulaista.
 
@@ -80,10 +80,10 @@ Käynnistä tässä vaiheessa terminaali uudelleen.
 
 Tämän jälkeen asennetaan ja määritellään käytettävä Ruby:n versio komennoilla
 
-    rbenv install 2.3.0
-    rbenv global 2.3.0
+    rbenv install 2.3.1
+    rbenv global 2.3.1
 
-Komento asentaa Rubyn version 2.3.0, joka on Rubyn uusin versio. Voit tarkistaa asennettavissa olevat versiot komennolla <code>rbenv install --list</code>
+Komento asentaa Rubyn version 2.3.1, joka on Rubyn uusin versio. Voit tarkistaa asennettavissa olevat versiot komennolla <code>rbenv install --list</code>
 
 Varmista, että komennon <code>which ruby</code> tulos on suunnilleen seuraava:
 
