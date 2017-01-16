@@ -42,13 +42,12 @@ Luento maanantaisin klo 16-18 salissa CK112.
 
 ### Paja
 
-tiistai 10-12
+tiistai 10-12 B221
 
-torstai 12-14
+torstai 12-14 B221
 
-perjantai 15-18
+perjantai 15-18 BK107
 
-Sali on todennäköisesti B221, tarkasta ovelta.
 
 ## Materiaali ja laskarit
 
