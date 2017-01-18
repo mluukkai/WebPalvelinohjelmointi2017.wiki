@@ -20,8 +20,6 @@ Voit halutessasi käyttää myös [RVM:ää](https://rvm.io/rvm/install)  eli rb
 
 ## Rails Windowsille
 
-
-
 Ruby on Railsin asentaminen Windowsiin onnistuu (ehkä) [Rails installerin](http://railsinstaller.org/en) avulla. Älä kuitenkaan lataa istalleria linkin takana olevalta sivulta vaan suoraan [täältä](https://s3.amazonaws.com/railsinstaller/Windows/railsinstaller-3.1.0.exe) Näin saat Railsista saman version jota käytämme kurssilla.
 
 Saatat tosin joutua tekemään sivulla [https://gist.github.com/luislavena/f064211759ee0f806c88](https://gist.github.com/luislavena/f064211759ee0f806c88) kerrotut toimenpiteet (step1, ..., step4)
@@ -45,6 +43,7 @@ sudo apt-get install libffi-dev
 Seuraa sivun [https://github.com/rbenv/rbenv#installation](https://github.com/rbenv/rbenv#installation) kohtaa Installation, Basic GitHub Checkout.
 * HUOM: kohdissa 2 ja 3 joudut (ainakin) laitoksen koneissa muuttamaan tiedostoa <code>.bashrc</code>
 * HUOM: muista asentaa myös ruby-build (yllä linkatun ohjeen 5. kohta eli https://github.com/rbenv/ruby-build#readme) ohjeen "Installing as an rbenv plugin" mukaan
+* HUOM: joudut (ehkä lisäämään) tiedostoon _.bashrc_ tai _.bash_profile_ myös rivin <code>eval "$(rbenv init -)"</code>
 
 Siirry kohtaan [Rubyn ja railsin asennus](https://github.com/mluukkai/WebPalvelinohjelmointi2017/wiki/railsin-asennus#rubyn-ja-railsin-asennus)
 
