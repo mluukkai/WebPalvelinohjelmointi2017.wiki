@@ -52,6 +52,8 @@ Siirry kohtaan [Rubyn ja railsin asennus](https://github.com/mluukkai/WebPalveli
 
 Rbenvin asennus onnistuu helpoiten homebrew:in avulla. Ohjeet homebrewin asennukseen löydät osoitteesta http://brew.sh/
 
+**HUOM**: jos kohta suoritettavien komentojen yhteydessä tulee valitusta liittyen _clock_gettime-symbol_iin, voi [tämä korjaus](http://miuku.net/tmp/ruby-mac-asennus.txt) auttaa.
+
 Homebrewin asennuksen jälkeen 
 
     brew update
