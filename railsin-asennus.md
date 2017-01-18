@@ -41,9 +41,9 @@ sudo apt-get install libffi-dev
 ```
 
 Seuraa sivun [https://github.com/rbenv/rbenv#installation](https://github.com/rbenv/rbenv#installation) kohtaa Installation, Basic GitHub Checkout.
-* HUOM: kohdissa 2 ja 3 joudut (ainakin) laitoksen koneissa muuttamaan tiedostoa <code>.bashrc</code>
-* HUOM: muista asentaa myös ruby-build (yllä linkatun ohjeen 5. kohta eli https://github.com/rbenv/ruby-build#readme) ohjeen "Installing as an rbenv plugin" mukaan
-* HUOM: joudut (ehkä lisäämään) tiedostoon _.bashrc_ tai _.bash_profile_ myös rivin <code>eval "$(rbenv init -)"</code>
+* HUOM1: kohdissa 2 ja 3 joudut (ainakin) laitoksen koneissa muuttamaan tiedostoa <code>.bashrc</code>
+* HUOM2: muista asentaa myös ruby-build (yllä linkatun ohjeen 5. kohta eli https://github.com/rbenv/ruby-build#readme) ohjeen "Installing as an rbenv plugin" mukaan
+* HUOM3: joudut lisäämään tiedostoon _.bashrc_ tai _.bash_profile_ myös rivin <code>eval "$(rbenv init -)"</code>
 
 Siirry kohtaan [Rubyn ja railsin asennus](https://github.com/mluukkai/WebPalvelinohjelmointi2017/wiki/railsin-asennus#rubyn-ja-railsin-asennus)
 
