@@ -2,6 +2,7 @@
 
 * materiaali ja tehtävät 
  * [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko1.md) tehtävien deadline su 22.1. klo 23.59
+ * [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko2.md) tehtävien deadline su 29.1. klo 23.59
 * [tehtäväkirjanpito](http://wadrorstats2017.herokuapp.com) 
 * paja
  * tiistai 10-12 B221
@@ -58,6 +59,7 @@ perjantai 15-18 BK107
 ## Materiaali ja laskarit
 
 * [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko1.md) tehtävien deadline su 22.1. klo 23.59
+* [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko2.md) tehtävien deadline su 29.1. klo 23.59
 
 
 ## Linkkejä
