@@ -1,4 +1,4 @@
-### **HUOM** Railsin versio 5.0 on jo ilmestynyt, emme kuitenkaan käytä kurssilla sitä. Voit omalla vastuulla käyttää myös versiota 5.0, mutta siinä tapauksessa joudut itse selvittämään versioiden välillä tapahtuneet muutokset.
+### **HUOM** Railsin versio 5.0 on jo ilmestynyt, kurssimateriaali on tehty version 4.2 pohjalta. 
 
 **:exclamation: Asennuksessa kestää erityisesti laitoksen koneilla pitkään :exclamation:**
 
@@ -20,9 +20,7 @@ Voit halutessasi käyttää myös [RVM:ää](https://rvm.io/rvm/install)  eli rb
 
 ## Rails Windowsille
 
-Ruby on Railsin asentaminen Windowsiin onnistuu (ehkä) [Rails installerin](http://railsinstaller.org/en) avulla. Älä kuitenkaan lataa istalleria linkin takana olevalta sivulta vaan suoraan [täältä](https://s3.amazonaws.com/railsinstaller/Windows/railsinstaller-3.1.0.exe) Näin saat Railsista saman version jota käytämme kurssilla.
-
-Saatat tosin joutua tekemään sivulla [https://gist.github.com/luislavena/f064211759ee0f806c88](https://gist.github.com/luislavena/f064211759ee0f806c88) kerrotut toimenpiteet (step1, ..., step4)
+Ruby on Railsin asentaminen Windowsiin onnistuu (ehkä) sivun [http://railsinstaller.org/en](http://railsinstaller.org/en) ohjeilla, saatat tosin joutua tekemään sivulla  [https://gist.github.com/luislavena/f064211759ee0f806c88](https://gist.github.com/luislavena/f064211759ee0f806c88) kerrotut toimenpiteet (step1, ..., step4)
 
 Kurssilla ei tarjota mitään tukea tai apua Windows-asennuksen tekemiseen. Jos asennus em. ohjeilla ei onnistu, Windows-käyttäjille on tarjolla [Virtual Box -image](https://github.com/mluukkai/WebPalvelinohjelmointi2017/wiki/railsin-asennus#virtualbox), johon on esiasennettu Linux sekä Rails-kehitysympäristö. 
 
