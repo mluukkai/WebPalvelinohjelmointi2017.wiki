@@ -9,7 +9,7 @@
 * paja
  * tiistai 10-12 B221
  * torstai 12-14 B221
- * perjantai 15-18 BK107
+ * perjantai 15-18 B221
 * kurssin irc-kanava #wadror
   * **Huom**: kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 * kurssilla on myös [telegram](https://telegram.org)-kanava <https://t.me/rorwepa>
