@@ -1,5 +1,6 @@
 ## Ajankohtaista
 
+* Toisen luennon blogialusta löytyy [linkin takaa](https://github.com/HY-TKTL/blogservice). Sieltä voi katsoa vinkkiä kunkin viikon tehtäviin.
 * **perjantain paja** siirtynyt saliin B221
 * materiaali ja tehtävät 
  * [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko1.md) tehtävien deadline su 22.1. klo 23.59
