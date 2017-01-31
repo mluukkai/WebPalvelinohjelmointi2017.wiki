@@ -7,7 +7,7 @@
  * [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko2.md) tehtävien deadline su 29.1. klo 23.59
  * [viikko 3](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko3.md) tehtävien deadline su 5.2. klo 23.59
 * mallivastaukset
- * [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2017/tree/master/mallivastaus/viikko1)
+ * <https://github.com/mluukkai/WebPalvelinohjelmointi2017/tree/master/mallivastaus>
 * [tehtäväkirjanpito](http://wadrorstats2017.herokuapp.com) 
 * paja
  * tiistai 10-12 B221
