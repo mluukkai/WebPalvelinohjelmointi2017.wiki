@@ -7,6 +7,7 @@
  * [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko2.md) tehtävien deadline su 29.1. klo 23.59
  * [viikko 3](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko3.md) tehtävien deadline su 5.2. klo 23.59
  * [viikko 4](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko4.md) tehtävien deadline su 12.2. klo 23.59
+ * [viikko 5](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko5.md) tehtävien deadline su 19.2. klo 23.59
 * mallivastaukset
  * <https://github.com/mluukkai/WebPalvelinohjelmointi2017/tree/master/mallivastaus>
 * [tehtäväkirjanpito](http://wadrorstats2017.herokuapp.com) 
@@ -65,6 +66,7 @@ Luento maanantaisin klo 16-18 salissa CK112.
 * [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko2.md) tehtävien deadline su 29.1. klo 23.59
 * [viikko 3](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko3.md) tehtävien deadline su 5.2. klo 23.59
  * [viikko 4](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko4.md) tehtävien deadline su 12.2. klo 23.59
+ * [viikko 5](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko5.md) tehtävien deadline su 19.2. klo 23.59
 
 ## Linkkejä
 
