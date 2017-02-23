@@ -3,11 +3,11 @@
 * Toisen luennon blogialusta löytyy [linkin takaa](https://github.com/HY-TKTL/blogservice). Sieltä voi katsoa vinkkiä kunkin viikon tehtäviin.
 * **perjantain paja** siirtynyt saliin B221
 * materiaali ja tehtävät 
- * [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko1.md) tehtävien deadline su 22.1. klo 23.59
- * [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko2.md) tehtävien deadline su 29.1. klo 23.59
- * [viikko 3](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko3.md) tehtävien deadline su 5.2. klo 23.59
- * [viikko 4](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko4.md) tehtävien deadline su 12.2. klo 23.59
- * [viikko 5](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko5.md) tehtävien deadline su 19.2. klo 23.59
+ * [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko1.md) 
+ * [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko2.md) 
+ * [viikko 3](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko3.md) 
+ * [viikko 4](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko4.md)
+ * [viikko 5](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko5.md) 
  * [viikko 6](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko6.md) tehtävien deadline su 26.2. klo 23.59
  * [viikko 7](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko7.md) tehtävien deadline __maanantaina__ 6.3. klo 23.59
 * mallivastaukset
