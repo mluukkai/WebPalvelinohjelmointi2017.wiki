@@ -1,5 +1,9 @@
 ## Ajankohtaista
 
+* Kurssikoe tiistaina 7.3. klo 9.00 A111
+  * viimevuotinen koe näytti [tältä](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/koe)
+  * kokeessa ei ole tarvetta kirjoittaa suuria määriä koodia, kysymykset liittyvät lähinnä valmiin koodin toiminnan selittämiseen
+  * kokeeseen saa ottaa A4:n kokoisen, käsin kirjoitetun lunttilapun
 * Toisen luennon blogialusta löytyy [linkin takaa](https://github.com/HY-TKTL/blogservice). Sieltä voi katsoa vinkkiä kunkin viikon tehtäviin.
 * **perjantain paja** siirtynyt saliin B221
 * materiaali ja tehtävät 
