@@ -6,7 +6,7 @@ Wadror-kurssin irc-kanava #wadror toimii myös harjoitustyön kanavana.
 
 ### demot
 
-Ennakkotiedoista poiketen kurssilla ei järjetetä demotilaisuutta
+kurssin lopussa demotilaisuus
 
 ### työn vamistuminen ja arvostelu
 
