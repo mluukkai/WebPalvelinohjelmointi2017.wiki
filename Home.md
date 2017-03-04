@@ -6,7 +6,6 @@
   * kokeessa ei ole tarvetta kirjoittaa suuria määriä koodia, kysymykset liittyvät lähinnä valmiin koodin toiminnan selittämiseen
   * kokeeseen saa ottaa A4:n kokoisen, käsin kirjoitetun lunttilapun
 * Toisen luennon blogialusta löytyy [linkin takaa](https://github.com/HY-TKTL/blogservice). Sieltä voi katsoa vinkkiä kunkin viikon tehtäviin.
-* **perjantain paja** siirtynyt saliin B221
 * materiaali ja tehtävät 
  * [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko1.md) 
  * [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko2.md) 
