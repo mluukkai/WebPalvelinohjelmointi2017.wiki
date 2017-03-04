@@ -1,5 +1,6 @@
 ## Ajankohtaista
 
+* Maamantaina 6.3. ylimääräinen paja klo 13-16 B221
 * Kurssikoe tiistaina 7.3. klo 9.00 A111
   * viimevuotinen koe näytti [tältä](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/koe)
   * kokeessa ei ole tarvetta kirjoittaa suuria määriä koodia, kysymykset liittyvät lähinnä valmiin koodin toiminnan selittämiseen
