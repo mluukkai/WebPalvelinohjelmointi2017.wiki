@@ -1,10 +1,9 @@
 ## Ajankohtaista
 
-* Maamantaina 6.3. ylimääräinen paja klo 13-16 B221
+
 * Kurssikoe tiistaina 7.3. klo 9.00 A111
-  * viimevuotinen koe näytti [tältä](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/koe)
-  * kokeessa ei ole tarvetta kirjoittaa suuria määriä koodia, kysymykset liittyvät lähinnä valmiin koodin toiminnan selittämiseen
-  * kokeeseen saa ottaa A4:n kokoisen, käsin kirjoitetun lunttilapun
+  * tehtävät 1, 2 ja 4 tarkastettu, pisteet [täällä](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/tulos_12_4.pdf)
+  * mallivastaukset ja arvosteluperusteet ilmestyvät periodin 4 alussa
 * Toisen luennon blogialusta löytyy [linkin takaa](https://github.com/HY-TKTL/blogservice). Sieltä voi katsoa vinkkiä kunkin viikon tehtäviin.
 * materiaali ja tehtävät 
  * [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko1.md) 
