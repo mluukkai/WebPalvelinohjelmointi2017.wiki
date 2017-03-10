@@ -2,7 +2,7 @@
 
 
 * Kurssikoe pidettiin tiistaina 7.3.
-  * tehtävät 1, 2 ja 4 tarkastettu, pisteet [täällä](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/tulos_12_4.pdf)
+  * tehtävät 1, 2, 4 ja 5 tarkastettu, pisteet [täällä](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/tulos_12_45.pdf)
   * mallivastaukset ja arvosteluperusteet ilmestyvät periodin 4 alussa
 * Toisen luennon blogialusta löytyy [linkin takaa](https://github.com/HY-TKTL/blogservice). Sieltä voi katsoa vinkkiä kunkin viikon tehtäviin.
 * materiaali ja tehtävät 
