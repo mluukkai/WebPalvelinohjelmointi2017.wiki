@@ -2,7 +2,8 @@ Kurssiin liittyy 1-5 opintopisteen laajuinen itsenäisesti (myös pareittain teh
 
 Harjoitustyöhön saa tarvittaessa ohjausta to 12-14 ja pe 14-16 salissa B221
 
-Wadror-kurssin irc-kanava #wadror toimii myös harjoitustyön kanavana.
+Wadror-kurssin [telegram](https://telegram.org)-kanava <https://t.me/rorwepa> ja irc-kanava #wadror toimivat 
+myös harjoitustyön kanavana.
 
 ### demot
 
