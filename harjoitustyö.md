@@ -1,20 +1,20 @@
-Kurssiin liittyy 1-5 opintopisteen laajuinen itsenäisesti (myös pareittain tehtävä työ on mahdollinen) tehtävä harjoitustyö, jonka voi suorittaa 4 periodin aikana (deadline xxx).
+Kurssiin liittyy 1-5 opintopisteen laajuinen itsenäisesti (myös pareittain tehtävä työ on mahdollinen) tehtävä harjoitustyö, jonka voi suorittaa 4 periodin aikana (deadline 14.5.).
 
-Harjoitustyöhön saa tarvittaessa ohjausta xxx.
+Harjoitustyöhön saa tarvittaessa ohjausta to 12-14 ja pe 14-16 salissa B221
 
 Wadror-kurssin irc-kanava #wadror toimii myös harjoitustyön kanavana.
 
 ### demot
 
-kurssin lopussa demotilaisuus
+kurssin lopussa (ehkä) demotilaisuus
 
 ### työn vamistuminen ja arvostelu
 
-Kun työsi on valmis arvosteltavaksi, lähetä email osoitteeseen mluukkai@cs.helsinki.fi. Työn tulee valmistua xxx
+Kun työsi on valmis arvosteltavaksi, lähetä email osoitteeseen mluukkai@cs.helsinki.fi. Työn tulee valmistua su 14.5. klo 23:59 mennessä
 
 ### ilmoittautuminen
 
-Rekisteröi projektisi osoitteeseen [http://wadrorstats2016.herokuapp.com/projects/new](http://wadrorstats2017.herokuapp.com/projects/new) viimeistään xxx.
+Rekisteröi projektisi osoitteeseen [http://wadrorstats2016.herokuapp.com/projects/new](http://wadrorstats2017.herokuapp.com/projects/new) 
 
 Github-repositoriosi README.md-tiedostossa tulee olla linkki projektin heroku-instanssiin (sekä Travisiin, CodeClimateen etc... jos ne ovat käytössä) sekä dokumentaatioon (ks. ensimmäisen pallolistan alin bulletti)
 
