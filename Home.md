@@ -12,7 +12,7 @@
  * [viikko 4](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko4.md)
  * [viikko 5](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko5.md) 
  * [viikko 6](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko6.md) 
- * [viikko 7](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko7.md) tehtävien deadline __maanantaina__ 6.3. klo 23.59
+ * [viikko 7](https://github.com/mluukkai/WebPalvelinohjelmointi2017/blob/master/web/viikko7.md) 
 * mallivastaukset
  * <https://github.com/mluukkai/WebPalvelinohjelmointi2017/tree/master/mallivastaus>
 * [tehtäväkirjanpito](http://wadrorstats2017.herokuapp.com) 
